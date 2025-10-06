@@ -1,0 +1,278 @@
+:root {
+    /* Professional & Minimal Palette */
+    --primary-color: #1E3A8A; /* Midnight Blue */
+    --secondary-color: #3B82F6; /* Sky Blue */
+    --background-color: #F3F4F6; /* Soft Gray */
+    --text-color: #6B7280; /* Slate Gray */
+    --accent-color: #FFFFFF; /* White */
+    --hover-color: #3B82F6;
+
+    /* Layout & Font */
+    --font-family: 'Arial', sans-serif;
+    --heading-size: 2rem;
+    --nav-gap: 30px;
+    --padding: 20px;
+}
+
+/* Reset */
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    padding: var(--padding);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: var(--heading-size);
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: var(--nav-gap);
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--hover-color);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to bottom right, var(--primary-color), var(--secondary-color));
+    color: var(--accent-color);
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--hover-color);
+    color: var(--accent-color);
+}
+
+/* About Section */
+#about {
+    background-color: var(--soft-gray);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--primary-color);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.about-photo:hover {
+    transform: scale(1.05);
+}
+
+#about p {
+    color: var(--slate-gray);
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Sections */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+/* Skills Section */
+#skills {
+    background-color: var(--background-color);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#skills h2 {
+    color: var(--primary-color);
+    margin-bottom: 40px;
+}
+
+/* Grid Layout for Skill Cards */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    justify-content: center;
+}
+
+/* Individual Skill Card */
+.skill-card {
+    background-color: var(--accent-color);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.skill-card h3 {
+    color: var(--primary-color);
+    margin: 10px 0;
+}
+
+.skill-card p {
+    font-size: 0.95rem;
+    color: var(--text-color);
+    margin-bottom: 15px;
+}
+
+/* Placeholder Logos */
+.skill-logo {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: var(--accent-color);
+}
+
+/* QuickBooks Placeholder */
+.quickbooks-logo {
+    background-color: #2CA01C; /* QuickBooks green */
+}
+
+/* Xero Placeholder */
+.xero-logo {
+    background-color: #13B5EA; /* Xero blue */
+}
+
+/* PDF Link Button */
+.pdf-link {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--accent-color);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.pdf-link:hover {
+    background-color: var(--primary-color);
+}
+
+
+/* Projects */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background-color: var(--accent-color);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.project-card h3 {
+    color: var(--primary-color);
+}
+
+/* Experience */
+.timeline {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.timeline li {
+    background-color: var(--accent-color);
+    margin: 20px 0;
+    padding: 20px;
+    border-left: 5px solid var(--primary-color);
+    border-radius: 5px;
+}
+
+/* Contact */
+.contact a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact a:hover {
+    color: var(--primary-color);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    padding: 15px;
+}
